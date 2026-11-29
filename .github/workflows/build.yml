@@ -1,11 +1,8 @@
-
 name: Build Tuntematon-menu
 
 on:
   workflow_dispatch:
   push:
-    branches:
-      - main
 
 jobs:
   build:
@@ -16,4 +13,3 @@ jobs:
 
       - name: Build Geode mod
         uses: geode-sdk/build-geode-mod@main
-
